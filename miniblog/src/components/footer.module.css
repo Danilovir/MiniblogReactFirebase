@@ -1,0 +1,9 @@
+/* Footer */
+.footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%; /* Faz o footer ocupar toda a largura */
+    background-color: #f1f1f1; /* Cor de fundo do footer, pode ser ajustada */
+    text-align: center;
+    padding: 10px 0;
+  }
